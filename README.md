@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI control for the Godot editor and your running game.</strong><br/>
-  345 tools &middot; 36 categories &middot; Godot 4.x &middot; live-verified
+  345 tools &middot; 36 categories &middot; Godot 4.x &middot; free tier included
 </p>
 
 <p align="center">
