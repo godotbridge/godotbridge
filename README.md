@@ -60,12 +60,12 @@ Your running game (runtime probe)
 
 | Tier | Tools | Categories | Price |
 |------|-------|------------|-------|
-| **Lite** | 67 | 12 | Free forever |
+| **Lite** | 96 | 14 | Free |
 | **Full** | 345 | 36 | $29 one-time |
 
-**Lite** covers scene analysis, file operations, editor interaction, project health, input setup, signals/groups, and more.
+**Lite** covers building scenes and nodes, writing scripts, running the game, reading errors, file operations, input setup, signals/groups, project health, and more.
 
-**Full** adds scene construction, animation systems, rigging, shader authoring, runtime game control, AI Image Studio, physics, navigation, multiplayer, and everything else.
+**Full** adds live game control, input simulation, animation systems, rigging, shader authoring, AI Image Studio, physics, navigation, multiplayer, and everything else.
 
 ## Links
 
